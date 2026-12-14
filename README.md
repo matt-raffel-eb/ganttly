@@ -12,7 +12,7 @@ Built with Flutter for macOS, Windows and Linux.
 |---|---|
 | `src/` | The Flutter app (code, tests, platform runners) |
 | `docs/` | Architecture, file format, roadmap, the original assessment |
-| `scripts/` | Run, test, build and clean (below) |
+| `scripts/` | Run, test, build, install and clean (below) |
 
 ## Run it
 
@@ -23,6 +23,7 @@ You need [fvm](https://fvm.app); the scripts use the Flutter version pinned in `
 | `scripts/run.sh [platform]` | Runs the app from source (debug; in the terminal `r` hot-reloads, `q` quits). |
 | `scripts/test.sh [path]` | Static analysis, then the tests (all, or one folder or file under `src/`). |
 | `scripts/build.sh [platform]` | A release build; prints where the app is. |
+| `scripts/install.sh` | macOS: a release build, installed in `/Applications` (replaces an older copy). |
 | `scripts/clean.sh` | Deletes build output and re-fetches packages, for a build in a strange state. |
 
 `platform` is `macos`, `windows` or `linux`; it defaults to the machine you're on (each platform builds only on its own OS). macOS needs 12 or later. Release builds for macOS are Apple Silicon only for now (see [docs/architecture.md](docs/architecture.md#platform-notes)).
